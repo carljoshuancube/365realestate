@@ -1,0 +1,4 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","framework":null,"buildCommand":null,"outputDirectory":".",
+"rewrites":[{"source":"/auth/:path*","destination":"https://ep-bold-dawn-bgvs5vzh.neonauth.c-9.eu-central-1.aws.neon.tech/neondb/auth/:path*"}],
+"redirects":[{"source":"/admin","destination":"/portal/#admin","permanent":false}],
+"headers":[{"source":"/(.*)","headers":[{"key":"X-Frame-Options","value":"DENY"},{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]},{"source":"/media/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=604800"}]}]}
